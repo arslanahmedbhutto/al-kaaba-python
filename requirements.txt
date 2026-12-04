@@ -1,0 +1,6 @@
+# No external PyPI packages are required.
+# This project uses only the Python standard library:
+#   - tkinter (bundled with standard Python installers on Windows/macOS;
+#              on Debian/Ubuntu Linux install via: sudo apt install python3-tk)
+#   - math
+#   - random

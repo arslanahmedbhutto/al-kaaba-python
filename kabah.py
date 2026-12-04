@@ -2,6 +2,8 @@ import tkinter as tk
 import math
 import random
 
+import utils.transport
+import utils.session
 WIDTH, HEIGHT = 920, 800
 BG_COLOR = "#04060c"
 

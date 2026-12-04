@@ -2,6 +2,10 @@
 
 A 3D architectural visualization and phased wireframe-to-shaded animation of **Al-Kaaba Al-Musharrafah** and **Al-Masjid Al-Haram** built from scratch in pure Python using `tkinter` and custom 3D perspective projection math—with zero external libraries or 3D engines.
 
+## Output Preview
+
+![Al-Kaaba 3D Pure Python Output](assets/kaaba_preview.png)
+
 ## Features
 - **3D Perspective & Backface Culling**: Custom 3D-to-2D projection (`to_camera`, `project`) with depth sorting.
 - **Authentic Kaaba Details**: Charcoal-black Kiswah with vertical silk panels, golden **Hizam** calligraphy belt, **Samadiyah** & **Qanadil** medallions, **Bab al-Kaaba & Sitara**, **Hajar al-Aswad** (Black Stone) in its silver bezel, **Mizab al-Rahmah**, and sloped marble **Shadharwan** base.
